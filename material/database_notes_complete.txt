@@ -296,10 +296,10 @@ Here a new DB is created. Now we shall create a table inside the DB:
 
 create database newgen
 
-Create Table Books(BookId char(5) Primary Key check(BookId Like 'B[0-9][0-9][0-9][0-9]'),
-BookName varchar(40) Not Null, AuthorName varchar(40) , Price SmallInt check( Price >0),
-Publish_Date smallDateTime , Publisher_Name varchar(40) Not Null,category varchar(25) , 
-BookLanguage varchar(20))
+Create Table Books(Id int Primary Key auto_incriment, code char(5) check(BookId Like 'B[0-9][0-9][0-9][0-9]') unique,
+title varchar(40) Not Null, authorName varchar(40) , Price SmallInt check( Price >100),
+Publish_Date smallDateTime , Publisher varchar(40) Not Null,category varchar(25) , 
+Book_Language varchar(20))
 
 Insert Into Books values('B1100','Idols','S.M. GavasKar',450,'8-May-87','Rupa','Auto Biography','English')
 
